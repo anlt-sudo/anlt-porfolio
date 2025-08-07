@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thanh An - Thực Tập Sinh RunSystem</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #1f1c2c, #928dab);
+      color: #fff;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      background: -webkit-linear-gradient(#ff6a00, #ee0979);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 10px #ff6a00; }
+      100% { text-shadow: 0 0 20px #ee0979; }
+    }
+
+    .content {
+      max-width: 800px;
+      margin: auto;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    .post {
+      margin-bottom: 30px;
+    }
+
+    .post h2 {
+      color: #ffb347;
+      margin-bottom: 10px;
+    }
+
+    .post p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Thanh An - Thực Tập Sinh RunSystem</h1>
+    <p>Blog chia sẻ hành trình học tập và phát triển</p>
+  </header>
+
+  <div class="content">
+    <div class="post">
+      <h2>Ngày đầu tiên tại RunSystem</h2>
+      <p>Hôm nay là ngày đầu tiên mình bắt đầu thực tập tại công ty RunSystem. Môi trường chuyên nghiệp và mọi người rất thân thiện!</p>
+    </div>
+
+    <div class="post">
+      <h2>Tìm hiểu Git & GitHub</h2>
+      <p>Mình đã học được cách sử dụng Git để quản lý mã nguồn, clone repository và tạo pull request. Thật tuyệt khi hiểu cách các dự án phần mềm thực tế được quản lý!</p>
+    </div>
+
+    <div class="post">
+      <h2>Thử thách đầu tiên: Làm một blog!</h2>
+      <p>Đây là kết quả của thử thách làm một blog siêu ngầu bằng HTML, CSS và JavaScript. Không chỉ học code, mà còn học cách truyền tải cảm xúc qua giao diện!</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Thanh An | Thực Tập Sinh RunSystem
+  </footer>
+
+  <script>
+    // Hiệu ứng chào mừng khi load trang
+    window.onload = function () {
+      alert("Chào mừng bạn đến với blog của Thanh An!");
+    };
+  </script>
+</body>
+</html>
